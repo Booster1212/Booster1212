@@ -107,10 +107,7 @@ My approach to development:
 
 ## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Booster1212&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Booster1212&layout=compact&theme=github_dark&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Booster1212&theme=github-dark&hide_border=true)
 
 ---
-
 *Building things, understanding systems, improving them one commit at a time.*
